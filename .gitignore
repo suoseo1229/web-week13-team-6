@@ -1,0 +1,28 @@
+# Build output
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+
+# Eclipse user/project metadata (regenerated from Maven)
+**/.settings/
+**/.classpath
+**/.project
+*.launch
+.metadata/
+
+# Other IDE / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration and generated uploads
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-local.yml
+**/file_repo/
+*.log
